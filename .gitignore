@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+*.mp4
+*.webm
+*.log
+demo/frames/
+demo/raw_video/
+tmp/
+.DS_Store
+Thumbs.db
